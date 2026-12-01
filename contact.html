@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Tokyo, Kyoto, Osaka, and Mt. Fuji with Japan Travel Guide. Find planning ideas, culture tips, and a sample travel budget.">
+    <title>Contact | Japan Travel Guide</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="japan.css">
+</head>
+<body>
+    <header class="site-header">
+        <p class="site-label">Discover somewhere new</p>
+        <h1>Japan Travel Guide</h1>
+        <p>Your next adventure.</p>
+    </header>
+    <nav aria-label="Main navigation">
+            <a href="index.html" class="button">Home</a>
+            <a href="destinations.html" class="button">Destinations</a>
+            <a href="planning.html" class="button">Trip Planning</a>
+            <a href="culture.html" class="button">Culture</a>
+            <a href="contact.html" class="button" aria-current="page">Contact / Plan Your Trip</a>
+    </nav>
+    <main id="main">
+        <div class="page-intro"><p class="eyebrow">Bring your ideas together</p><h2>Contact / Plan Your Trip</h2><p>Use the trip inquiry form to outline where you want to go and what you would like to explore.</p></div>
+        <div class="contact-layout">
+            <section aria-labelledby="inquiry-heading">
+                <h3 id="inquiry-heading">Trip Inquiry Form</h3>
+                <p class="form-note" id="form-note">This class demonstration sends your entries to the textbook's demo server and displays its response. It does not book a trip or send an email. Use sample information rather than personal details.</p>
+                
+                <form action="https://webdevbasics.net/scripts/demo.php" method="post" aria-describedby="form-note">
+                    
+                    <div class="form-grid">
+                        <div><label for="name">Name *</label><input type="text" id="name" name="name" required maxlength="100" placeholder="Sample Traveler" autocomplete="off"></div>
+                        <div><label for="email">Email *</label><input type="email" id="email" name="email" required maxlength="150" placeholder="traveler@example.com" autocomplete="off"></div>
+                        <div><label for="destination">Destination of Interest *</label><select id="destination" name="destination" required><option value="">Choose a destination</option>
+                            <option value="Tokyo">Tokyo</option><option value="Kyoto">Kyoto</option><option value="Osaka">Osaka</option>
+                            <option value="Mt. Fuji">Mt. Fuji</option>
+                            <option value="Multiple destinations">Multiple destinations</option></select></div>
+                        <div><label for="travel-date">Preferred Travel Date</label><input type="date" id="travel-date" name="travel_date"></div>
+                        <div><label for="travelers">Number of Travelers</label>
+                            <input type="number" id="travelers" name="travelers" min="1" max="20" value="1"></div>
+                    </div>
+              
+                    <label for="message">Questions / Trip Details *</label><textarea id="message" name="message" rows="6" maxlength="2000" required placeholder="Tell us what you would like to explore."></textarea>
+                    <div class="form-actions"><button type="submit" class="button">Submit Inquiry</button><button type="reset" class="secondary-button">Clear Form</button></div>
+                </form>
+            </section>
+            
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2026 Japan Travel Guide &middot; TJ Anie-Botwe</p>
+        <p>ITEC 231 &middot; <a href="contact.html">Plan your trip</a></p>
+        <details class="credits">
+            <summary>Sources and photo credits</summary>
+            <p>Travel information: <a href="https://www.japan.travel/en/">Japan National Tourism Organization</a>.
+            Photographs: <a href="https://unsplash.com">Unsplash</a></p>
+        </details>
+    </footer>
+</body>
+</html>
